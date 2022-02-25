@@ -1,4 +1,4 @@
-# How to Download
+# How to Download the _Latest Release_
 
 ## 1. Go to the Releases page
 ### You can find it on the right side or by clicking on an image
