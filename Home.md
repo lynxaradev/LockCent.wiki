@@ -1,4 +1,4 @@
-# How-TO Page
+# How To Page
 ## [1. How to Download the Latest Release](https://github.com/LynxarA-Coding/LockCent/wiki/How-To#how-to-download-the-latest-release)
 ## [2. How to Track Current Release](https://github.com/LynxarA-Coding/LockCent/wiki/How-To#you-can-track-the-latest-release-on-a-main-page)
 
